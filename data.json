@@ -1,92 +1,92 @@
 {
- "updated": "2026-11-27T14:17:38.721Z",
+ "updated": "2026-11-30T14:26:33.856Z",
  "source": "https://myscoreprediction.com",
  "teams": {
   "real": {
    "ok": true,
-   "url": "https://myscoreprediction.com/la-liga/real-madrid-cf-vs-deportivo-alavs-2026-11-29/",
-   "home": "Real Madrid CF",
-   "away": "Deportivo Alavés",
-   "score": {
-    "home": 3,
-    "away": 0
-   },
-   "probs": {
-    "home": 84,
-    "draw": 11,
-    "away": 5
-   },
-   "names_consistent": true,
-   "meta_consistent": true,
-   "date_text": "November 28, 2026 — 20:00 UTC",
-   "kickoff_iso": "2026-11-28T20:00:00.000Z",
-   "matchday": "14",
-   "snapshot": "Nov 15, 2026 — 05:14 UTC ",
-   "confidence": "High",
-   "over25": null,
-   "btts": 32,
-   "crest_home": "https://crests.football-data.org/86.png",
-   "crest_away": "https://crests.football-data.org/263.png",
-   "pick1x2": "1",
-   "pick_by_prob": "1",
-   "tracked_is_home": true
-  },
-  "barca": {
-   "ok": true,
-   "url": "https://myscoreprediction.com/la-liga/rc-deportivo-la-corua-vs-fc-barcelona-2026-11-29/",
-   "home": "RC Deportivo La Coruña",
-   "away": "FC Barcelona",
+   "url": "https://myscoreprediction.com/la-liga/real-sociedad-de-ftbol-vs-real-madrid-cf-2026-12-02/",
+   "home": "Real Sociedad de Fútbol",
+   "away": "Real Madrid CF",
    "score": {
     "home": 1,
-    "away": 3
-   },
-   "probs": {
-    "home": 13,
-    "draw": 18,
-    "away": 69
-   },
-   "names_consistent": true,
-   "meta_consistent": true,
-   "date_text": "November 29, 2026 — 15:15 UTC",
-   "kickoff_iso": "2026-11-29T15:15:00.000Z",
-   "matchday": "14",
-   "snapshot": "Nov 16, 2026 — 04:52 UTC ",
-   "confidence": "Medium",
-   "over25": null,
-   "btts": 57,
-   "crest_home": "https://crests.football-data.org/560.png",
-   "crest_away": "https://crests.football-data.org/81.png",
-   "pick1x2": "2",
-   "pick_by_prob": "2",
-   "tracked_is_home": false
-  },
-  "atleti": {
-   "ok": true,
-   "url": "https://myscoreprediction.com/la-liga/elche-cf-vs-club-atltico-de-madrid-2026-11-29/",
-   "home": "Elche CF",
-   "away": "Club Atlético de Madrid",
-   "score": {
-    "home": 0,
     "away": 2
    },
    "probs": {
     "home": 22,
-    "draw": 28,
-    "away": 50
+    "draw": 22,
+    "away": 56
    },
    "names_consistent": true,
    "meta_consistent": true,
-   "date_text": "November 28, 2026 — 17:30 UTC",
-   "kickoff_iso": "2026-11-28T17:30:00.000Z",
-   "matchday": "14",
-   "snapshot": "Nov 15, 2026 — 04:47 UTC ",
+   "date_text": "December 2, 2026 — 18:00 UTC",
+   "kickoff_iso": "2026-12-02T18:00:00.000Z",
+   "matchday": "23",
+   "snapshot": "Nov 19, 2026 — 04:02 UTC ",
    "confidence": "Medium",
    "over25": null,
-   "btts": 36,
-   "crest_home": "https://crests.football-data.org/285.png",
-   "crest_away": "https://crests.football-data.org/78.png",
+   "btts": 63,
+   "crest_home": "https://crests.football-data.org/92.png",
+   "crest_away": "https://crests.football-data.org/86.png",
    "pick1x2": "2",
    "pick_by_prob": "2",
+   "tracked_is_home": false
+  },
+  "barca": {
+   "ok": true,
+   "url": "https://myscoreprediction.com/la-liga/fc-barcelona-vs-club-atltico-de-madrid-2026-12-02/",
+   "home": "FC Barcelona",
+   "away": "Club Atlético de Madrid",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "probs": {
+    "home": 58,
+    "draw": 22,
+    "away": 20
+   },
+   "names_consistent": true,
+   "meta_consistent": true,
+   "date_text": "December 2, 2026 — 20:30 UTC",
+   "kickoff_iso": "2026-12-02T20:30:00.000Z",
+   "matchday": "23",
+   "snapshot": "Nov 19, 2026 — 04:28 UTC ",
+   "confidence": "Medium",
+   "over25": null,
+   "btts": 60,
+   "crest_home": "https://crests.football-data.org/81.png",
+   "crest_away": "https://crests.football-data.org/78.png",
+   "pick1x2": "1",
+   "pick_by_prob": "1",
+   "tracked_is_home": true
+  },
+  "atleti": {
+   "ok": true,
+   "url": "https://myscoreprediction.com/la-liga/fc-barcelona-vs-club-atltico-de-madrid-2026-12-02/",
+   "home": "FC Barcelona",
+   "away": "Club Atlético de Madrid",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "probs": {
+    "home": 58,
+    "draw": 22,
+    "away": 20
+   },
+   "names_consistent": true,
+   "meta_consistent": true,
+   "date_text": "December 2, 2026 — 20:30 UTC",
+   "kickoff_iso": "2026-12-02T20:30:00.000Z",
+   "matchday": "23",
+   "snapshot": "Nov 19, 2026 — 04:28 UTC ",
+   "confidence": "Medium",
+   "over25": null,
+   "btts": 60,
+   "crest_home": "https://crests.football-data.org/81.png",
+   "crest_away": "https://crests.football-data.org/78.png",
+   "pick1x2": "1",
+   "pick_by_prob": "1",
    "tracked_is_home": false
   }
  },
