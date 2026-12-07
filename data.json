@@ -1,90 +1,90 @@
 {
- "updated": "2026-12-04T14:12:43.732Z",
+ "updated": "2026-12-07T14:25:58.075Z",
  "source": "https://myscoreprediction.com",
  "teams": {
   "real": {
    "ok": true,
-   "url": "https://myscoreprediction.com/la-liga/athletic-club-vs-real-madrid-cf-2026-12-06/",
-   "home": "Athletic Club",
-   "away": "Real Madrid CF",
-   "score": {
-    "home": 1,
-    "away": 2
-   },
-   "probs": {
-    "home": 23,
-    "draw": 25,
-    "away": 52
-   },
-   "names_consistent": true,
-   "meta_consistent": true,
-   "date_text": "December 6, 2026 — 15:15 UTC",
-   "kickoff_iso": "2026-12-06T15:15:00.000Z",
-   "matchday": "15",
-   "snapshot": "Nov 23, 2026 — 04:26 UTC ",
-   "confidence": "Medium",
-   "over25": null,
-   "btts": 55,
-   "crest_home": "https://crests.football-data.org/77.png",
-   "crest_away": "https://crests.football-data.org/86.png",
-   "pick1x2": "2",
-   "pick_by_prob": "2",
-   "tracked_is_home": false
-  },
-  "barca": {
-   "ok": true,
-   "url": "https://myscoreprediction.com/la-liga/fc-barcelona-vs-rc-celta-de-vigo-2026-12-06/",
-   "home": "FC Barcelona",
-   "away": "RC Celta de Vigo",
+   "url": "https://myscoreprediction.com/la-liga/real-madrid-cf-vs-ca-osasuna-2026-12-13/",
+   "home": "Real Madrid CF",
+   "away": "CA Osasuna",
    "score": {
     "home": 3,
-    "away": 0
+    "away": 1
    },
    "probs": {
-    "home": 80,
+    "home": 81,
     "draw": 12,
-    "away": 8
+    "away": 7
    },
    "names_consistent": true,
    "meta_consistent": true,
-   "date_text": "December 5, 2026 — 20:00 UTC",
-   "kickoff_iso": "2026-12-05T20:00:00.000Z",
-   "matchday": "15",
-   "snapshot": "Nov 22, 2026 — 05:12 UTC ",
+   "date_text": "December 13, 2026 — 20:00 UTC",
+   "kickoff_iso": "2026-12-13T20:00:00.000Z",
+   "matchday": "16",
+   "snapshot": "Nov 12, 2026 — 07:15 UTC ",
    "confidence": "High",
    "over25": null,
-   "btts": 32,
-   "crest_home": "https://crests.football-data.org/81.png",
-   "crest_away": "https://crests.football-data.org/558.png",
+   "btts": 61,
+   "crest_home": "https://crests.football-data.org/86.png",
+   "crest_away": "https://crests.football-data.org/79.png",
    "pick1x2": "1",
    "pick_by_prob": "1",
    "tracked_is_home": true
   },
-  "atleti": {
+  "barca": {
    "ok": true,
-   "url": "https://myscoreprediction.com/la-liga/club-atltico-de-madrid-vs-real-betis-balompi-2026-12-06/",
-   "home": "Club Atlético de Madrid",
-   "away": "Real Betis Balompié",
+   "url": "https://myscoreprediction.com/la-liga/mlaga-cf-vs-fc-barcelona-2026-12-13/",
+   "home": "Málaga CF",
+   "away": "FC Barcelona",
    "score": {
-    "home": 2,
-    "away": 0
+    "home": 1,
+    "away": 3
    },
    "probs": {
-    "home": 57,
-    "draw": 25,
-    "away": 18
+    "home": 23,
+    "draw": 20,
+    "away": 57
    },
    "names_consistent": true,
    "meta_consistent": true,
-   "date_text": "December 6, 2026 — 20:00 UTC",
-   "kickoff_iso": "2026-12-06T20:00:00.000Z",
-   "matchday": "15",
-   "snapshot": "Nov 23, 2026 — 04:55 UTC ",
-   "confidence": "Medium",
+   "date_text": "December 12, 2026 — 17:30 UTC",
+   "kickoff_iso": "2026-12-12T17:30:00.000Z",
+   "matchday": "16",
+   "snapshot": "Nov 12, 2026 — 07:15 UTC ",
+   "confidence": "High",
    "over25": null,
-   "btts": 42,
+   "btts": 65,
+   "crest_home": "https://crests.football-data.org/84.png",
+   "crest_away": "https://crests.football-data.org/81.png",
+   "pick1x2": "2",
+   "pick_by_prob": "2",
+   "tracked_is_home": false
+  },
+  "atleti": {
+   "ok": true,
+   "url": "https://myscoreprediction.com/la-liga/club-atltico-de-madrid-vs-valencia-cf-2026-12-13/",
+   "home": "Club Atlético de Madrid",
+   "away": "Valencia CF",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "probs": {
+    "home": 66,
+    "draw": 20,
+    "away": 14
+   },
+   "names_consistent": true,
+   "meta_consistent": true,
+   "date_text": "December 13, 2026 — 13:00 UTC",
+   "kickoff_iso": "2026-12-13T13:00:00.000Z",
+   "matchday": "16",
+   "snapshot": "Nov 12, 2026 — 07:15 UTC ",
+   "confidence": "High",
+   "over25": null,
+   "btts": 51,
    "crest_home": "https://crests.football-data.org/78.png",
-   "crest_away": "https://crests.football-data.org/90.png",
+   "crest_away": "https://crests.football-data.org/95.png",
    "pick1x2": "1",
    "pick_by_prob": "1",
    "tracked_is_home": true
