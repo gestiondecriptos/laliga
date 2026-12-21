@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T17:59:43.199Z",
+ "updated": "2026-12-21T21:30:45.436Z",
  "source": "https://myscoreprediction.com",
  "teams": {
   "real": {
-   "ok": true,
+   "ok": false,
    "url": "https://myscoreprediction.com/la-liga/rc-deportivo-la-corua-vs-real-madrid-cf-2026-12-20/",
    "home": "RC Deportivo La Coruña",
    "away": "Real Madrid CF",
@@ -29,66 +29,68 @@
    "crest_away": "https://crests.football-data.org/86.png",
    "pick1x2": "2",
    "pick_by_prob": "2",
-   "tracked_is_home": false
+   "tracked_is_home": false,
+   "stale": true,
+   "error": "No se pudo leer el marcador/probabilidades de https://myscoreprediction.com/la-liga/real-madrid-cf-vs-getafe-cf-2027-01-03/"
   },
   "barca": {
    "ok": true,
-   "url": "https://myscoreprediction.com/la-liga/fc-barcelona-vs-real-sociedad-de-ftbol-2026-12-20/",
-   "home": "FC Barcelona",
-   "away": "Real Sociedad de Fútbol",
+   "url": "https://myscoreprediction.com/la-liga/rcd-espanyol-de-barcelona-vs-fc-barcelona-2027-01-03/",
+   "home": "RCD Espanyol de Barcelona",
+   "away": "FC Barcelona",
    "score": {
-    "home": 3,
-    "away": 2
+    "home": 1,
+    "away": 3
    },
    "probs": {
-    "home": 54,
-    "draw": 20,
-    "away": 26
+    "home": 17,
+    "draw": 22,
+    "away": 61
    },
    "names_consistent": true,
    "meta_consistent": true,
-   "date_text": "December 19, 2026 — 20:00 UTC",
-   "kickoff_iso": "2026-12-19T20:00:00.000Z",
-   "matchday": "17",
-   "snapshot": "Nov 19, 2026 — 07:15 UTC ",
-   "confidence": "Medium",
+   "date_text": "January 2, 2027 — 20:00 UTC",
+   "kickoff_iso": "2027-01-02T20:00:00.000Z",
+   "matchday": "18",
+   "snapshot": "Dec 21, 2026 — 04:41 UTC ",
+   "confidence": "High",
    "over25": null,
-   "btts": 70,
-   "crest_home": "https://crests.football-data.org/81.png",
-   "crest_away": "https://crests.football-data.org/92.png",
-   "pick1x2": "1",
-   "pick_by_prob": "1",
-   "tracked_is_home": true
+   "btts": 52,
+   "crest_home": "https://crests.football-data.org/80.png",
+   "crest_away": "https://crests.football-data.org/81.png",
+   "pick1x2": "2",
+   "pick_by_prob": "2",
+   "tracked_is_home": false
   },
   "atleti": {
    "ok": true,
-   "url": "https://myscoreprediction.com/la-liga/rc-celta-de-vigo-vs-club-atltico-de-madrid-2026-12-20/",
-   "home": "RC Celta de Vigo",
+   "url": "https://myscoreprediction.com/la-liga/rayo-vallecano-de-madrid-vs-club-atltico-de-madrid-2027-01-03/",
+   "home": "Rayo Vallecano de Madrid",
    "away": "Club Atlético de Madrid",
    "score": {
-    "home": 2,
-    "away": 1
+    "home": 1,
+    "away": 2
    },
    "probs": {
-    "home": 47,
-    "draw": 20,
-    "away": 33
+    "home": 25,
+    "draw": 24,
+    "away": 51
    },
    "names_consistent": true,
    "meta_consistent": true,
-   "date_text": "December 20, 2026 — 15:15 UTC",
-   "kickoff_iso": "2026-12-20T15:15:00.000Z",
-   "matchday": "17",
-   "snapshot": "Nov 19, 2026 — 07:15 UTC ",
+   "date_text": "January 2, 2027 — 13:00 UTC",
+   "kickoff_iso": "2027-01-02T13:00:00.000Z",
+   "matchday": "18",
+   "snapshot": "Dec 21, 2026 — 04:08 UTC ",
    "confidence": "Medium",
    "over25": null,
-   "btts": 57,
-   "crest_home": "https://crests.football-data.org/558.png",
+   "btts": 58,
+   "crest_home": "https://crests.football-data.org/87.png",
    "crest_away": "https://crests.football-data.org/78.png",
-   "pick1x2": "1",
-   "pick_by_prob": "1",
+   "pick1x2": "2",
+   "pick_by_prob": "2",
    "tracked_is_home": false
   }
  },
- "status": "ok"
+ "status": "partial"
 }
