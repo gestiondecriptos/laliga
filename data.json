@@ -1,37 +1,35 @@
 {
- "updated": "2026-12-21T21:30:45.436Z",
+ "updated": "2026-12-24T19:26:21.808Z",
  "source": "https://myscoreprediction.com",
  "teams": {
   "real": {
-   "ok": false,
-   "url": "https://myscoreprediction.com/la-liga/rc-deportivo-la-corua-vs-real-madrid-cf-2026-12-20/",
-   "home": "RC Deportivo La Coruña",
-   "away": "Real Madrid CF",
+   "ok": true,
+   "url": "https://myscoreprediction.com/la-liga/real-madrid-cf-vs-getafe-cf-2027-01-03/",
+   "home": "Real Madrid CF",
+   "away": "Getafe CF",
    "score": {
-    "home": 1,
-    "away": 2
+    "home": 3,
+    "away": 0
    },
    "probs": {
-    "home": 25,
-    "draw": 20,
-    "away": 55
+    "home": 83,
+    "draw": 12,
+    "away": 5
    },
    "names_consistent": true,
    "meta_consistent": true,
-   "date_text": "December 20, 2026 — 20:00 UTC",
-   "kickoff_iso": "2026-12-20T20:00:00.000Z",
-   "matchday": "17",
-   "snapshot": "Nov 19, 2026 — 07:15 UTC ",
+   "date_text": "January 3, 2027 — 15:15 UTC",
+   "kickoff_iso": "2027-01-03T15:15:00.000Z",
+   "matchday": "18",
+   "snapshot": "Dec 22, 2026 — 04:16 UTC ",
    "confidence": "High",
    "over25": null,
-   "btts": 69,
-   "crest_home": "https://crests.football-data.org/560.png",
-   "crest_away": "https://crests.football-data.org/86.png",
-   "pick1x2": "2",
-   "pick_by_prob": "2",
-   "tracked_is_home": false,
-   "stale": true,
-   "error": "No se pudo leer el marcador/probabilidades de https://myscoreprediction.com/la-liga/real-madrid-cf-vs-getafe-cf-2027-01-03/"
+   "btts": 25,
+   "crest_home": "https://crests.football-data.org/86.png",
+   "crest_away": "https://crests.football-data.org/82.png",
+   "pick1x2": "1",
+   "pick_by_prob": "1",
+   "tracked_is_home": true
   },
   "barca": {
    "ok": true,
@@ -92,5 +90,5 @@
    "tracked_is_home": false
   }
  },
- "status": "partial"
+ "status": "ok"
 }
